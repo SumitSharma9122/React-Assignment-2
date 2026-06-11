@@ -1,0 +1,10 @@
+/**
+ * index.css
+ * Minimal global resets imported before App.css.
+ * Most styling is in App.css and component-specific CSS files.
+ */
+
+/* Ensure the body takes full height */
+html, body {
+  height: 100%;
+}
